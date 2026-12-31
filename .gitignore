@@ -1,0 +1,17 @@
+# Dataset files
+*.csv
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Trained model and checkpoints
+saved_summary_model/
+results/
+checkpoint-*/
+
+# Secrets
+.env
+
